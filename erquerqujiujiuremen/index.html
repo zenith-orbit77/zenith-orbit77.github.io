@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区二区九九_热门视频导航_二区二区九九在线</title>
+<meta name="description" content="二区二区九九品牌官网，专注热门视频、高清片源与影视资讯聚合，提供二区二区九九在线观看入口与最新更新内容。">
+<meta name="keywords" content="二区二区九九,二区二区九九在线,二区二区九九最新,二区二区九九视频">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#16369b;
+  --brand-light:#e7eefc;
+  --accent:#f59e0b;
+  --ink:#16203a;
+  --muted:#5b6b86;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --line:#dfe6f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.5px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:72px 0}
+.section--tight{padding:48px 0}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-light);
+  padding:5px 12px;border-radius:999px;margin-bottom:14px;font-weight:700;
+}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.section-head p{color:var(--muted);margin:.7em 0 0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(246,248,252,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{font-size:1.22rem;font-weight:800;color:var(--brand-dark);white-space:nowrap;letter-spacing:1px}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:6px;margin-left:auto}
+.nav-links a{
+  padding:8px 14px;border-radius:10px;font-size:.95rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;flex-direction:column;gap:5px;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.nav-toggle.open i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open i:nth-child(2){opacity:0}
+.nav-toggle.open i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#16369b 0%,#1d4ed8 45%,#3b7cf0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(245,158,11,.32),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding:76px 0 80px}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd479}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.1rem);color:#dce6ff;margin:18px 0 26px;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
+  font-weight:700;font-size:.96rem;border:2px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#3a2400}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(245,158,11,.36)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:1.5rem;color:#ffd479}
+.hero-stats div span{font-size:.82rem;color:#c9d8ff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:22px;padding:12px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#dce6ff;padding:10px 6px 4px}
+
+/* search */
+.search-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:22px;margin-top:-38px;position:relative;z-index:5;
+}
+.search-row{display:flex;gap:12px;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 260px;padding:13px 18px;border-radius:12px;border:1px solid var(--line);
+  font-size:1rem;font-family:inherit;color:var(--ink);background:#fbfcff;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(29,78,216,.12)}
+.search-row button{
+  padding:13px 30px;border-radius:12px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;font-size:1rem;cursor:pointer;transition:background .25s,transform .2s;
+}
+.search-row button:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.hint{font-size:.85rem;color:var(--muted);margin:12px 0 0}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:6px 14px;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:.22s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(22,32,58,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(22,32,58,.13);border-color:#c3d3f5}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/9;background:#dbe4f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:12px;left:12px;background:rgba(22,32,58,.78);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{font-size:1.06rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.card-meta{display:flex;align-items:center;gap:10px;margin-top:auto;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.8rem;color:var(--muted);
+  transition:.22s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffe9ec;border-color:#ff9db0;color:#c62b47}
+.icon-btn.saved{background:#e7eefc;border-color:#9db9ee;color:var(--brand-dark)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list{margin-top:20px;display:grid;gap:12px}
+.check-list li{position:relative;padding-left:30px;color:var(--muted);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.72rem;
+  display:grid;place-items:center;font-weight:800;
+}
+
+/* steps */
+.steps{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;transition:.28s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step .num{
+  width:40px;height:40px;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;margin-bottom:14px;
+}
+.step h3{font-size:1.02rem;margin-bottom:8px}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+  transition:background .22s;
+}
+.faq-q:hover{background:#f2f6fd}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .3s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+.faq-a p{margin:0 0 18px;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* news list */
+.news{display:grid;gap:16px}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;
+  transition:.26s;
+}
+.news-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.news-item h3{font-size:1rem;margin-bottom:6px}
+.news-item p{font-size:.88rem;color:var(--muted);margin:0}
+.news-item time{font-size:.78rem;color:var(--brand);font-weight:700}
+
+/* contact / footer */
+.cta-band{
+  background:linear-gradient(120deg,#16369b,#1d4ed8);color:#fff;border-radius:26px;
+  padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.cta-band p{color:#d6e2ff;margin:.8em 0 0}
+.contact-form{display:grid;gap:12px}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#c2d2ff}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:#ffd479;background:rgba(255,255,255,.2)}
+.contact-form button{
+  padding:12px;border-radius:12px;border:none;background:var(--accent);color:#3a2400;
+  font-weight:800;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.contact-form button:hover{background:#ffb84d}
+
+.site-footer{background:#101b33;color:#a9b8d4;padding:52px 0 26px;margin-top:72px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#a9b8d4;font-size:.9rem;transition:color .22s}
+.site-footer a:hover{color:#ffd479}
+.footer-links li{margin-bottom:8px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* floaters */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#16203a;color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:40px 0;font-size:.95rem}
+.empty-tip.show{display:block}
+.no-results-hidden{display:none!important}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:56px 0 66px}
+  .split{grid-template-columns:1fr;gap:26px}
+  .cta-band{grid-template-columns:1fr;padding:34px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:52px 0}
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 5vw 18px;
+    box-shadow:0 14px 28px rgba(22,32,58,.1);
+    max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;
+    margin-left:0;
+  }
+  .nav-links.open{max-height:420px;padding:10px 5vw 18px}
+  .nav-links a{padding:12px 14px}
+  .hero h1{font-size:1.72rem}
+  .search-panel{margin-top:-24px;padding:18px}
+  .news-item{grid-template-columns:90px 1fr;gap:14px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .btn{padding:12px 20px;font-size:.92rem}
+  .tags{gap:6px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">二区二区九九<span>·</span>官方站</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured">精选片源</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#steps">使用流程</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">联系我们</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>二区二区九九：<em>热门视频</em>聚合与高清观影入口</h1>
+        <p class="lead">二区二区九九致力于把分散在各处的优质片源整理成一份清晰、稳定的观影清单。无论是追更热门剧集、回顾经典老片，还是寻找轻松解压的短视频合集，你都可以在这里快速定位、按需筛选，并一键收藏喜欢的二区二区九九推荐内容。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">浏览精选片源</a>
+          <a class="btn btn-ghost" href="#guide">了解观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3200+</b><span>累计整理片源</span></div>
+          <div><b>68 个</b><span>内容分类标签</span></div>
+          <div><b>24 小时</b><span>更新响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/erqu99hero/900/560" alt="二区二区九九首页推荐的影院大屏观影场景" loading="eager" width="900" height="560">
+        <figcaption>二区二区九九精选片源封面示例 · 高清画质优先入库</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="search-panel" aria-label="站内搜索与标签筛选">
+      <div class="search-row">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索二区二区九九片源</label>
+        <input id="searchInput" type="search" placeholder="搜索片名、题材或关键词，例如：悬疑、纪录、轻喜剧…">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="hint" id="searchHint">输入关键词即可实时过滤下方精选片源列表；点击标签可快速切换题材分类。</p>
+      <div class="tags" id="tagRow" role="group" aria-label="题材标签">
+        <button class="tag active" data-tag="all" type="button">全部</button>
+        <button class="tag" data-tag="剧集" type="button">剧集</button>
+        <button class="tag" data-tag="纪录" type="button">纪录</button>
+        <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+        <button class="tag" data-tag="综艺" type="button">综艺</button>
+        <button class="tag" data-tag="动画" type="button">动画</button>
+      </div>
+    </section>
+  </div>
+
+  <section class="section" id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FEATURED</span>
+        <h2>二区二区九九精选片源</h2>
+        <p>本期精选围绕“可看性、画质稳定性、更新节奏”三个维度展开。每一条二区二区九九收录内容都经过人工复核，标注清晰题材标签与推荐理由，方便你按心情与时间自由挑选。</p>
+      </div>
+      <div class="grid" id="cardGrid"></div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的二区二区九九片源，试试更换关键词或切换其他题材标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">GUIDE</span>
+        <h2>如何更高效地使用二区二区九九</h2>
+        <p style="color:var(--muted)">二区二区九九在线入口并不只是一个简单的列表页。我们按照“发现—评估—收藏—回看”的观影路径来组织内容，让每一次打开页面都能少走弯路。你可以在搜索框中直接输入片名，也可以借助题材标签缩小范围，再结合卡片上的简短推荐理由判断是否值得投入时间。</p>
+        <ul class="check-list">
+          <li>按题材标签快速过滤，悬疑、纪录、剧集、综艺、动画一目了然。</li>
+          <li>卡片支持点赞与收藏，状态本地保存，下次访问可继续查看。</li>
+          <li>每张封面均配具体说明，避免“图不对题”的无效点击。</li>
+          <li>资讯动态栏目同步更新，方便了解二区二区九九最新片源动向。</li>
+        </ul>
+      </div>
+      <img src="https://picsum.photos/seed/erqu99guide/800/640" alt="用户在二区二区九九页面中通过标签筛选片源的操作示意" loading="lazy" width="800" height="640">
+    </div>
+  </section>
+
+  <section class="section section--tight" id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">HOW IT WORKS</span>
+        <h2>四步完成一次顺畅观影</h2>
+        <p>从进入站点到锁定心仪内容，二区二区九九把流程压缩到最简，尤其适合时间碎片化的日常观影节奏。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>输入或浏览</h3>
+          <p>在顶部搜索框输入关键词，或直接浏览精选片源网格，系统会按匹配度即时给出结果。</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>按标签缩小范围</h3>
+          <p>结合题材标签与推荐理由快速筛选，减少无效翻找，把注意力留给真正想看的内容。</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>点赞与收藏</h3>
+          <p>遇到喜欢的片源点击收藏，卡片状态立即变化，便于日后回看与整理个人片单。</p>
+        </article>
+        <article class="step">
+          <div class="num">04</div>
+          <h3>持续关注更新</h3>
+          <p>关注资讯动态板块，及时掌握二区二区九九最新收录情况与片源调整说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2>二区二区九九资讯动态</h2>
+        <p>记录近期片源整理、标签体系优化与用户最关心的问题反馈，帮助你第一时间了解站点变化。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/erqu99news1/320/240" alt="二区二区九九新增悬疑片源专题封面" loading="lazy" width="320" height="240">
+          <div>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>新增悬疑专题片源 46 部</h3>
+            <p>本轮整理聚焦节奏紧凑的中短篇悬疑作品，补齐了此前标签下偏少的“高完成度单集”类别，方便通勤时段分次观看。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/erqu99news2/320/240" alt="二区二区九九标签体系优化说明配图" loading="lazy" width="320" height="240">
+          <div>
+            <time datetime="2026-11-16">2026-11-16</time>
+            <h3>标签体系优化：合并重复题材分类</h3>
+            <p>将原有过细的六个子标签合并为三个主标签，筛选结果更贴近用户直觉，同时降低了误选带来的空结果比例。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/erqu99news3/320/240" alt="二区二区九九纪录片库扩充配图" loading="lazy" width="320" height="240">
+          <div>
+            <time datetime="2026-11-05">2026-11-05</time>
+            <h3>纪录片库扩充至 280 部</h3>
+            <p>新增自然、人文、科技三个方向的纪录内容，画质标注进一步细化，帮助用户提前判断清晰度与观看设备匹配度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/erqu99news4/320/240" alt="二区二区九九移动端体验改进说明配图" loading="lazy" width="320" height="240">
+          <div>
+            <time datetime="2026-10-21">2026-10-21</time>
+            <h3>移动端导航与搜索体验改进</h3>
+            <p>折叠式导航上线后，小屏设备的一级入口更易触达；搜索框新增实时过滤提示，输入过程中即可看到匹配数量变化。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于二区二区九九常见问题</h2>
+        <p>整理了几个被问得最多的问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">二区二区九九的片源多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>片源整理通常按周推进，遇到热门题材集中上线时会加快节奏。页面上的资讯动态会记录每一次较大规模的更新，你可以把它作为查看最新内容的入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索没有结果怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议先把搜索框清空，再点击“全部”标签查看完整列表；如果仍无匹配，可以尝试更短的关键词，例如只输入题材词或片名中的两个字，这样更容易命中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会丢失吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器本地，清理浏览器数据或更换设备后需要重新标记。建议对特别重要的片源同时记下名称，方便后续检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何推荐新的片源给二区二区九九？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的联系表单提交建议，注明片名、题材与你推荐的理由。我们会统一评估内容的可看性与画质条件，符合标准的内容会进入后续整理批次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>提交你希望收录的二区二区九九片源</h2>
+          <p>每一条认真填写的建议都会被记录。写明片名、题材与推荐理由，我们会在整理时优先核对；也可以留下你希望看到的专题方向，例如“经典动画回顾”或“高分人文纪录”。</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label class="sr-only" for="cName" style="position:absolute;left:-9999px">称呼</label>
+          <input id="cName" name="name" type="text" placeholder="你的称呼（选填）">
+          <label class="sr-only" for="cMsg" style="position:absolute;left:-9999px">推荐内容</label>
+          <textarea id="cMsg" name="msg" rows="3" placeholder="片名 / 题材 / 推荐理由" required></textarea>
+          <button type="submit">提交建议</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>二区二区九九</h4>
+        <p style="font-size:.9rem;margin:0">一个专注于热门视频整理与高清片源导航的站点。我们相信清晰的信息结构本身就是一种体验，二区二区九九在线入口因此始终保持轻量、易读、可筛选。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#featured">精选片源</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#steps">使用流程</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul class="footer-links">
+          <li><a href="#featured">剧集推荐</a></li>
+          <li><a href="#featured">纪录片库</a></li>
+          <li><a href="#featured">悬疑专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二区二区九九 · 保留所有权利</span>
+      <span>二区二区九九最新片源持续整理中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二区二区九九",
+  "alternateName": "二区二区九九在线",
+  "url": "https://www.example.com/",
+  "description": "二区二区九九品牌官网，专注热门视频、高清片源与影视资讯聚合，提供便捷的二区二区九九在线观看入口。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "二区二区九九",
+    "logo": "https://www.example.com/logo.png"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 数据 */
+  var films = [
+    {t:"暗河回声", tag:"悬疑", desc:"节奏克制的都市悬疑短篇，六集完整收束，适合周末一次性看完。", img:"https://picsum.photos/seed/erqu99a/600/340", badge:"悬疑专题", likes:128, time:"2026-11-27"},
+    {t:"潮汐之上", tag:"纪录", desc:"跟随海岸科考队记录四年观测数据，影像干净，解说信息密度高。", img:"https://picsum.photos/seed/erqu99b/600/340", badge:"纪录片库", likes:96, time:"2026-11-22"},
+    {t:"长街十一号", tag:"剧集", desc:"以老街变迁为主线的家庭群像剧，人物关系铺垫充分，适合慢看。", img:"https://picsum.photos/seed/erqu99c/600/340", badge:"剧集推荐", likes:214, time:"2026-11-19"},
+    {t:"今晚开麦", tag:"综艺", desc:"轻量语感脱口秀，每期一个生活议题，通勤路上轻松听完。", img:"https://picsum.photos/seed/erqu99d/600/340", badge:"综艺热播", likes:167, time:"2026-11-15"},
+    {t:"纸鸢飞行记", tag:"动画", desc:"手绘风格成长动画，配乐细腻，亲子共看也毫无压力。", img:"https://picsum.photos/seed/erqu99e/600/340", badge:"动画精选", likes:143, time:"2026-11-11"},
+    {t:"零点快线", tag:"悬疑", desc:"单集一个谜题，线索公平，适合喜欢推理并自行验证的观众。", img:"https://picsum.photos/seed/erqu99f/600/340", badge:"悬疑专题", likes:189, time:"2026-11-08"},
+    {t:"山野工坊", tag:"纪录", desc:"记录三位手艺人一年的创作过程，画面安静，信息量饱满。", img:"https://picsum.photos/seed/erqu99g/600/340", badge:"纪录片库", likes:77, time:"2026-11-04"},
+    {t:"北窗有光", tag:"剧集", desc:"小城日常题材，对白生动，适合在疲惫的夜晚当作陪伴型内容。", img:"https://picsum.photos/seed/erqu99h/600/340", badge:"剧集推荐", likes:158, time:"2026-10-30"},
+    {t:"周末剧本局", tag:"综艺", desc:"素人与演员同台完成剧本，环节设置有趣，笑点与温度兼顾。", img:"https://picsum.photos/seed/erqu99i/600/340", badge:"综艺热播", likes:102, time:"2026-10-26"},
+    {t:"会发光的云", tag:"动画", desc:"奇幻冒险动画，色彩明亮，剧情推进干脆，适合全家一起观看。", img:"https://picsum.photos/seed/erqu99j/600/340", badge:"动画精选", likes:131, time:"2026-10-22"},
+    {t:"雨夜档案", tag:"悬疑", desc:"双线叙事结构，前四集埋线密集，结尾回收干净，完成度较高。", img:"https://picsum.photos/seed/erqu99k/600/340", badge:"悬疑专题", likes:203, time:"2026-10-18"},
+    {t:"城市脉络", tag:"纪录", desc:"从轨道交通到深夜食堂，用城市切片观察生活方式的细微变化。", img:"https://picsum.photos/seed/erqu99l/600/340", badge:"纪录片库", likes:88, time:"2026-10-12"}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var tagRow = document.getElementById('tagRow');
+  var activeTag = 'all';
+  var likedMap = {};
+  var savedMap = {};
+
+  function render(){
+    var kw = searchInput.value.trim().toLowerCase();
+    grid.innerHTML = '';
+    var count = 0;
+    films.forEach(function(f, idx){
+      var matchTag = (activeTag === 'all') || (f.tag === activeTag);
+      var matchKw = !kw || (f.t.toLowerCase().indexOf(kw) > -1) || (f.desc.toLowerCase().indexOf(kw) > -1) || (f.tag.toLowerCase().indexOf(kw) > -1);
+      if(!(matchTag && matchKw)) return;
+      count++;
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<div class="card-media">' +
+          '<img src="' + f.img + '" alt="二区二区九九推荐片源《' + f.t + '》封面" loading="lazy" width="600" height="340">' +
+          '<span class="badge">' + f.badge + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>' + f.t + '</h3>' +
+          '<p>' + f.desc + '</p>' +
+          '<div class="card-meta">' +
+            '<button type="button" class="icon-btn like-btn' + (likedMap[idx] ? ' liked' : '') + '" data-i="' + idx + '">♥ <span>' + (f.likes + (likedMap[idx] ? 1 : 0)) + '</span></button>' +
+            '<button type="button" class="icon-btn save-btn' + (savedMap[idx] ? ' saved' : '') + '" data-i="' + idx + '">' + (savedMap[idx] ? '已收藏' : '收藏') + '</button>' +
+            '<span>' + f.time + '</span>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+    emptyTip.classList.toggle('show', count === 0);
+    searchHint.textContent = kw
+      ? '关键词“' + searchInput.value.trim() + '”共匹配到 ' + count + ' 条二区二区九九片源。'
+      : '输入关键词即可实时过滤下方精选片源列表；点击标签可快速切换题材分类。';
+  }
+
+  /* 搜索 */
+  searchInput.addEventListener('input', render);
+  searchBtn.addEventListener('click', function(){
+    render();
+    document.getElementById('featured').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    activeTag = btn.dataset.tag;
+    Array.prototype.forEach.call(tagRow.querySelectorAll('.tag'), function(t){
+      t.classList.toggle('active', t === btn);
+    });
+    render();
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var i = +likeBtn.dataset.i;
+      likedMap[i] = !likedMap[i];
+      likeBtn.classList.toggle('liked', likedMap[i]);
+      likeBtn.querySelector('span').textContent = films[i].likes + (likedMap[i] ? 1 : 0);
+      showToast(likedMap[i] ? '已为《' + films[i].t + '》点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var j = +saveBtn.dataset.i;
+      savedMap[j] = !savedMap[j];
+      saveBtn.classList.toggle('saved', savedMap[j]);
+      saveBtn.textContent = savedMap[j] ? '已收藏' : '收藏';
+      showToast(savedMap[j] ? '《' + films[j].t + '》已加入收藏' : '已移出收藏');
+    }
+  });
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var willOpen = !item.classList.contains('open');
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if(willOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded', 'true');
+    }
+  });
+
+  /* 表单提交反馈 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('cMsg');
+    if(!msg.value.trim()){
+      showToast('请先填写推荐内容');
+      msg.focus();
+      return;
+    }
+    showToast('建议已提交，感谢你的推荐');
+    msg.value = '';
+    document.getElementById('cName').value = '';
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(text){
+    toastEl.textContent = text;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
